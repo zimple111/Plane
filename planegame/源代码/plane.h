@@ -1,0 +1,9 @@
+#pragma once
+#include <stdio.h>
+#include <tchar.h>
+#include <stdlib.h>
+#include <graphics.h>
+#include <conio.h>
+#include <windows.h>
+#include <time.h>
+#include <math.h>
